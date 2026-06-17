@@ -13,3 +13,5 @@ model products {
   precio      Float
   descripcion String?
 }
+
+// comentario de prueba
